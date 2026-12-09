@@ -1,6 +1,6 @@
 # symfony-accounting-demo
 
-Version: 3.0.35
+Version: 3.0.36
 
 A demo of symfony-accounting-ds: a French and a Belgian ledger, their documents, a bank statement and a fiscal year
 
