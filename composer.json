@@ -1,6 +1,6 @@
 {
   "name": "wexample/symfony-accounting-demo",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "type": "library",
   "license": "MIT",
   "description": "A demo of symfony-accounting-ds: a French and a Belgian ledger, their documents, a bank statement and a fiscal year",
@@ -24,7 +24,7 @@
     "php": ">=8.5",
     "wexample/symfony-helpers": ">=21.0.0",
     "wexample/symfony-loader": ">=40.0.0",
-    "wexample/symfony-design-system": ">=64.0.0",
+    "wexample/symfony-design-system": ">=66.0.0",
     "wexample/symfony-accounting": ">=12.0.0",
     "wexample/symfony-accounting-fr": ">=8.0.0",
     "wexample/symfony-accounting-be": ">=8.0.0",
